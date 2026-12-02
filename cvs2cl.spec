@@ -3,12 +3,12 @@
 Summary:	Generator of ChangeLogs from `cvs log` output
 Name:		cvs2cl
 Version:	2.73
-Release:	4
+Release:	5
 Source0:	%{url}/cvs2cl.pl
 Source1:	%{url}/changelogs.html
 License:	GPL
 Group:		Development/Other
-URL:		%{url}
+URL:		https://www.red-bean.com/cvs2cl/
 BuildArch:	noarch
 
 %description
